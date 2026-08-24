@@ -1,0 +1,10 @@
+* **Clean Video Capture:** Captures the live video feed and strips away the background completely, isolating only the person.
+* **Structural Guidance Input:** Generates a lightweight, real-time 3D rough wireframe or sketch of the target clothing (like a t-shirt and shorts) moving in sync with the body.
+* **Zero-Redundancy Processing:** Skips heavy global image generation by treating the structural sketch as the absolute boundary for the new outfit, eliminating the need to paint the clothing twice.
+* **Localized Silhouette Inpainting:** Restricts the AI's processing power strictly to the target clothing zone, blending the edges of the rough sketch over the body without altering the rest of the frame.
+* **Accessory Protection Buffer:** Automatically maps a perimeter around the face, hair, glasses, and hands (such as bangles) to lock those pixels and prevent them from being accidentally modified or clipped.
+* **Direct Pass-Through Layer:** Feeds the real, unedited face, hair, skin, and accessories straight from the clean camera feed directly into the final output window.
+* **Light-GPU Optimization:** Keeps computational overhead low enough to run smoothly on modest hardware by avoiding multi-step body-tracking models and heavy global diffusion loops.
+# use model CharmNet or likewise harmonizer
+* simply create simple guidances and simple overlays to iteratively combine them with the model.
+* refine them to acheive a realism look with real time?
